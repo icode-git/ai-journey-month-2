@@ -1,0 +1,7 @@
+Neural networks learn by adjusting weights through a process called backpropagation and gradient descent.
+The learning rate controls how big of a step the model takes when updating its weights. If it is too high, the model overshoots; if it is too low, training takes forever.
+
+Overfitting happens when a machine learning model memorizes the training data instead of learning general patterns, causing it to perform poorly on new test data.
+Common ways to prevent overfitting include adding more training data, using regularization, or applying dropout in neural networks.
+
+Retrieval-Augmented Generation (RAG) reduces LLM hallucinations by searching an external knowledge base first and feeding the retrieved context into the prompt.
